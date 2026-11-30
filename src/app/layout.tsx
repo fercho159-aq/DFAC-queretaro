@@ -8,12 +8,12 @@ import Script from 'next/script';
 import { FloatingActionButtons } from '@/components/floating-action-buttons';
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://dfacparacimbra.com.mx'),
+  metadataBase: new URL('https://www.dfacparacimbra.com.mx'),
   title: {
-    default: 'DFAC - Accesorios para Cimbra en Querétaro y el Bajío',
-    template: '%s | DFAC Accesorios para Cimbra Querétaro',
+    default: 'DFAC | Accesorios para Cimbra Querétaro, Entrega 24h',
+    template: '%s | DFAC Querétaro',
   },
-  description: 'Venta de accesorios para cimbra, puntales, silletas, cuñas, desmoldante y productos para concreto en Querétaro y el Bajío. Entrega en 24 horas.',
+  description: 'Accesorios para cimbra en Querétaro y Bajío: puntales, silletas, cuñas, desmoldante, vibradores. Entrega en obra en 24h. Cotiza en línea.',
   keywords: ['cimbra queretaro', 'andamios queretaro', 'construccion bajio', 'accesorios para cimbra queretaro', 'puntales queretaro', 'silletas queretaro'],
   verification: {
     google: [
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'es_MX',
     siteName: 'DFAC - Accesorios para Cimbra Querétaro',
-    description: 'Venta de accesorios para cimbra, puntales, silletas y productos para concreto en Querétaro y el Bajío. Entrega en 24 horas.',
+    description: 'Accesorios para cimbra en Querétaro y Bajío: puntales, silletas, cuñas, vibradores. Entrega en obra en 24h.',
   },
 };
 

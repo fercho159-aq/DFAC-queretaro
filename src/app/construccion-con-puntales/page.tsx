@@ -11,9 +11,9 @@ const TEL = '4421550415';
 const TEL_DISPLAY = '442 155 0415';
 
 export const metadata: Metadata = {
-  title: 'Construcción con Puntales | DFAC Accesorios para Cimbra',
+  title: 'Puntales para Construcción',
   description:
-    'Puntales metálicos certificados para construcción: telescópicos, reforzados y extra fuertes. Diferentes capacidades de carga y altura. Asesoría y cotización inmediata.',
+    'Puntales metálicos certificados UNE-EN 1065 para obra en Querétaro y Bajío: telescópicos, reforzados, extra fuertes. Tabla de cargas y cotización.',
 };
 
 const beneficios = [

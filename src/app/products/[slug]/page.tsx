@@ -45,10 +45,10 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     : `${siteUrl}/Image/og-default.png`;
 
   return {
-    title: `${product.name} | DFAC Accesorios para Cimbra Querétaro`,
+    title: product.name,
     description,
     openGraph: {
-      title: `${product.name} | DFAC Accesorios para Cimbra Querétaro`,
+      title: `${product.name} | DFAC Querétaro`,
       description,
       url: `${siteUrl}/products/${slug}`,
       siteName: 'DFAC Accesorios para Cimbra Querétaro',

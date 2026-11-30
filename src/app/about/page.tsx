@@ -1,5 +1,11 @@
 
+import type { Metadata } from 'next';
 import Image from 'next/image';
+
+export const metadata: Metadata = {
+  title: 'Nosotros',
+  description: 'Desde 2010 distribuyendo accesorios para cimbra, andamios y puntales en Querétaro y Bajío. +1,000 proyectos entregados. Entrega en 24h.',
+};
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';

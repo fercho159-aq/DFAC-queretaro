@@ -1,5 +1,11 @@
 
+import type { Metadata } from 'next';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
+
+export const metadata: Metadata = {
+  title: 'Preguntas Frecuentes',
+  description: 'Dudas sobre productos de cimbra, entregas en Querétaro y Bajío, pagos, certificaciones y pedidos al mayoreo. Respuestas rápidas de DFAC.',
+};
 import { Button } from "@/components/ui/button";
 import { Mail, Phone } from "lucide-react";
 import { WhatsAppIcon } from '@/components/icons/whatsapp-icon';

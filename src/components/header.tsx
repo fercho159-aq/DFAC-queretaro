@@ -17,6 +17,7 @@ const navLinks = [
   { href: "/about", label: "Nosotros" },
   { href: "/#promociones", label: "Promociones" },
   { href: "/videos", label: "Videos" },
+  { href: "/blog", label: "Blog" },
   { href: "/faq", label: "Preguntas frecuentes" },
 ];
 

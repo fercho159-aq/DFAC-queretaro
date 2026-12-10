@@ -1,6 +1,6 @@
 
 import Link from "next/link"
-import { Mail, Phone, Facebook, Instagram, Linkedin, MapPin } from "lucide-react"
+import { Mail, Phone, Facebook, Instagram, MapPin } from "lucide-react"
 import Image from "next/image"
 
 export function Footer() {
@@ -14,21 +14,28 @@ export function Footer() {
             </Link>
             <p className="text-muted-foreground">Tu socio en construcción en Querétaro y el Bajío.</p>
             <div className="flex space-x-4">
-                <Link href="#" className="text-muted-foreground hover:text-primary"><Facebook /></Link>
-                <Link href="#" className="text-muted-foreground hover:text-primary"><Instagram /></Link>
-                <Link href="https://www.tiktok.com/@accesorios.dfac" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" /></svg></Link>
-                <Link href="#" className="text-muted-foreground hover:text-primary"><Linkedin /></Link>
+                <Link href="https://www.facebook.com/share/1GYpQ8pWLK/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="text-muted-foreground hover:text-primary"><Facebook /></Link>
+                <Link href="https://www.instagram.com/dfac_cimbra?igsh=a3k4NWJhNDVnMXM2" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="text-muted-foreground hover:text-primary"><Instagram /></Link>
+                <Link href="https://www.tiktok.com/@accesorios.dfac" target="_blank" rel="noopener noreferrer" aria-label="TikTok" className="text-muted-foreground hover:text-primary"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" /></svg></Link>
             </div>
-            <div className="rounded-lg overflow-hidden border h-[180px]">
+            <div className="rounded-lg overflow-hidden border h-[180px] relative">
               <iframe
                 title="Ubicación de DFAC Querétaro en Google Maps"
-                src="https://maps.google.com/maps?q=Prol.%20Bernardo%20Quintana%202481%2C%20Felipe%20Carrillo%20Puerto%2C%2076113%20Santiago%20de%20Quer%C3%A9taro%2C%20Qro&z=15&output=embed"
+                src="https://maps.google.com/maps?q=DFAC+QUERETARO+Prol+Bernardo+Quintana+2481&output=embed"
                 width="100%"
                 height="100%"
                 style={{ border: 0 }}
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
               />
+              <a
+                href="https://www.google.com/maps/place/DFAC+QUERETARO/data=!4m2!3m1!1s0x0:0x6a0637a1ad6716ca?sa=X&ved=1t:2428&ictx=111"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="absolute bottom-2 right-2 bg-white/95 text-primary font-semibold text-xs px-3 py-1.5 rounded-md shadow-md hover:bg-white transition"
+              >
+                Ver en Google Maps ↗
+              </a>
             </div>
           </div>
           <div>
@@ -47,12 +54,19 @@ export function Footer() {
             <ul className="mt-4 space-y-3">
               <li className="flex items-start space-x-2 text-muted-foreground">
                 <MapPin className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
-                 <p>Prol. Bernardo Quintana 2481, Felipe Carrillo Puerto, 76113 Santiago de Querétaro, Qro.</p>
+                 <a
+                   href="https://www.google.com/maps/place/DFAC+QUERETARO/data=!4m2!3m1!1s0x0:0x6a0637a1ad6716ca?sa=X&ved=1t:2428&ictx=111"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   className="hover:text-primary transition-colors"
+                 >Prol. Bernardo Quintana 2481, Felipe Carrillo Puerto, 76113 Santiago de Querétaro, Qro.</a>
               </li>
               <li className="flex items-start space-x-2 text-muted-foreground">
                 <Phone className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
                 <div className="flex flex-col">
-                  <a href="tel:4421550415" className="hover:text-primary transition-colors">442 155 0415</a>
+                  <a href="tel:4422517168" className="hover:text-primary transition-colors">442 251 7168</a>
+                  <a href="tel:4422517169" className="hover:text-primary transition-colors">442 251 7169</a>
+                  <a href="tel:4421550415" className="hover:text-primary transition-colors">442 155 0415 <span className="text-xs text-muted-foreground">(WhatsApp)</span></a>
                 </div>
               </li>
               <li className="flex items-center space-x-2 text-muted-foreground">

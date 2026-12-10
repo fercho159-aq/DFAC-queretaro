@@ -71,8 +71,8 @@ export default function RootLayout({
                 },
               ],
               sameAs: [
-                'https://www.facebook.com/share/1GYpQ8pWLK/',
-                'https://www.instagram.com/dfac_cimbra',
+                'https://www.facebook.com/profile.php?id=100083655130654',
+                'https://www.instagram.com/queretarodfac/',
                 'https://www.tiktok.com/@accesorios.dfac',
               ],
             }),

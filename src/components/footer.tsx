@@ -14,8 +14,8 @@ export function Footer() {
             </Link>
             <p className="text-muted-foreground">Tu socio en construcción en Querétaro y el Bajío.</p>
             <div className="flex space-x-4">
-                <Link href="https://www.facebook.com/share/1GYpQ8pWLK/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="text-muted-foreground hover:text-primary"><Facebook /></Link>
-                <Link href="https://www.instagram.com/dfac_cimbra?igsh=a3k4NWJhNDVnMXM2" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="text-muted-foreground hover:text-primary"><Instagram /></Link>
+                <Link href="https://www.facebook.com/profile.php?id=100083655130654" target="_blank" rel="noopener noreferrer" aria-label="Facebook DFAC Querétaro" className="text-muted-foreground hover:text-primary"><Facebook /></Link>
+                <Link href="https://www.instagram.com/queretarodfac/" target="_blank" rel="noopener noreferrer" aria-label="Instagram DFAC Querétaro" className="text-muted-foreground hover:text-primary"><Instagram /></Link>
                 <Link href="https://www.tiktok.com/@accesorios.dfac" target="_blank" rel="noopener noreferrer" aria-label="TikTok" className="text-muted-foreground hover:text-primary"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" /></svg></Link>
             </div>
             <div className="rounded-lg overflow-hidden border h-[180px] relative">
@@ -66,7 +66,8 @@ export function Footer() {
                 <div className="flex flex-col">
                   <a href="tel:4422517168" className="hover:text-primary transition-colors">442 251 7168</a>
                   <a href="tel:4422517169" className="hover:text-primary transition-colors">442 251 7169</a>
-                  <a href="tel:4421550415" className="hover:text-primary transition-colors">442 155 0415 <span className="text-xs text-muted-foreground">(WhatsApp)</span></a>
+                  <a href="https://wa.me/524421550415" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">442 155 0415 <span className="text-xs text-muted-foreground">(WhatsApp)</span></a>
+                  <a href="https://wa.me/525546134738" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">55 4613 4738 <span className="text-xs text-muted-foreground">(WhatsApp)</span></a>
                 </div>
               </li>
               <li className="flex items-center space-x-2 text-muted-foreground">

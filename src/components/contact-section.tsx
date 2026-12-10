@@ -64,7 +64,8 @@ export function ContactSection() {
                             <div className="flex flex-col space-y-1 mt-1">
                                 <a href="tel:4422517168" className="text-sm text-primary font-semibold hover:underline">442 251 7168</a>
                                 <a href="tel:4422517169" className="text-sm text-primary font-semibold hover:underline">442 251 7169</a>
-                                <a href="tel:4421550415" className="text-sm text-primary font-semibold hover:underline">442 155 0415 <span className="text-xs text-muted-foreground font-normal">(WhatsApp)</span></a>
+                                <a href="https://wa.me/524421550415" target="_blank" rel="noopener noreferrer" className="text-sm text-primary font-semibold hover:underline">442 155 0415 <span className="text-xs text-muted-foreground font-normal">(WhatsApp)</span></a>
+                                <a href="https://wa.me/525546134738" target="_blank" rel="noopener noreferrer" className="text-sm text-primary font-semibold hover:underline">55 4613 4738 <span className="text-xs text-muted-foreground font-normal">(WhatsApp)</span></a>
                             </div>
                         </div>
                     </div>

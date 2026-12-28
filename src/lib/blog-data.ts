@@ -3,6 +3,8 @@ export interface BlogPostSection {
   paragraphs: string[];
   image?: string;       // imagen opcional dentro del cuerpo
   imageAlt?: string;
+  table?: { headers: string[]; rows: string[][] };  // tabla opcional
+  links?: { label: string; href: string }[];        // enlaces a productos o WhatsApp
 }
 
 export interface BlogPost {
@@ -19,6 +21,332 @@ export interface BlogPost {
 }
 
 export const blogPosts: BlogPost[] = [
+  {
+    slug: "silletas-para-cimbra-en-queretaro-tipos-aplicaciones",
+    title: "Silletas para cimbra en Querétaro: guía de tipos y aplicaciones para tu obra",
+    excerpt: "Compara las silletas para varilla y malla disponibles en Querétaro: recubrimiento, carga máxima, separación recomendada y cuál usar en cada tipo de losa.",
+    image: "/Image/silleta-h-uso.png",
+    category: "Guías",
+    location: "Querétaro y El Bajío",
+    author: "Equipo DFAC Querétaro",
+    date: "2026-12-28",
+    readTime: "5 min",
+    content: [
+      {
+        heading: "¿Qué es una silleta y para qué sirve?",
+        paragraphs: [
+          "Una silleta es un separador de plástico que sostiene la varilla o la malla a una altura fija sobre la cimbra o el terreno. Su trabajo es que el acero quede donde lo marcan los planos cuando entra el concreto, y no recargado en el fondo de la losa.",
+          "Esa distancia entre el acero y la cara del concreto se llama recubrimiento. Si falta, la varilla queda expuesta a la humedad y se oxida; si sobra, el acero deja de trabajar en la posición para la que se calculó. Calzar con piedras, pedazos de block o recortes de varilla no garantiza una altura pareja, y por eso se usan silletas de medida fija.",
+          "Las silletas también se conocen como separadores de concreto o calzas. En DFAC Querétaro las manejamos para varilla y para malla electrosoldada, en medidas de 1.5 a 15 cm según el modelo.",
+        ],
+      },
+      {
+        heading: "Tabla comparativa de silletas para varilla y malla",
+        paragraphs: [
+          "Estos son los modelos con los datos de su ficha técnica. La primera pregunta es si tu armado es de varilla o de malla; la segunda, qué recubrimiento pide tu plano.",
+        ],
+        table: {
+          headers: ["Modelo", "Acero", "Recubrimiento", "Carga máxima", "Uso principal"],
+          rows: [
+            ["Silleta H", "Varilla hasta 1 1/2\"", "2.5 a 15 cm", "275 kg", "Losas, trabes, prefabricados"],
+            ["Silleta H de 4 puntos", "Varilla hasta 1 1/2\"", "4 a 10 cm", "275 kg", "Losas, trabes, acabado aparente"],
+            ["Silleta F", "Varilla hasta 3/4\"", "2 y 2.5 cm", "250 kg", "Losas, trabes y contratrabes"],
+            ["Silleta piramidal", "Varilla y malla hasta 1/2\"", "3 a 11 cm", "250 kg", "Losas de cimentación"],
+            ["Silleta de entrepiso", "Varilla y malla hasta 1/2\"", "1.9 a 6.5 cm", "250 kg", "Losas con acabado aparente"],
+            ["Silleta para malla", "Malla calibre 1 a 10", "2.5 a 15 cm", "250 kg", "Losas de cimentación"],
+            ["Silleta de entrepiso para malla", "Malla calibre 1 a 10", "2.5 a 7.5 cm", "250 kg", "Entrepisos y azoteas"],
+            ["Silleta flexible para malla", "Malla calibre 4 a 10", "1.5 y 2.5 cm", "300 kg (150 kg sobre casetón)", "Capa de compresión sobre casetón"],
+          ],
+        },
+      },
+      {
+        heading: "Silletas para varilla: H, F y piramidal",
+        paragraphs: [
+          "La silleta H es la opción para armados pesados. Recibe varilla de hasta 1 1/2 pulgadas y tiene la gama de alturas más amplia. Como toca la cimbra en muy poca superficie, casi no deja marca y funciona en concreto aparente. La versión de 4 puntos ofrece un apoyo más estable en medidas de 4 a 10 cm.",
+          "La silleta F resuelve dos recubrimientos con una sola pieza: 2 cm de un lado y 2.5 cm del otro. Su base ancha ayuda sobre superficies poco compactadas.",
+          "La silleta piramidal se usa en losas de cimentación y contratrabes con varilla o malla de hasta 1/2 pulgada. Su base amplia le da estabilidad cuando se apoya sobre la plantilla.",
+        ],
+        links: [
+          { label: "Ver silleta H para varilla", href: "/products/silleta-h-para-varilla" },
+          { label: "Ver silleta F", href: "/products/silleta-f" },
+          { label: "Ver silleta piramidal", href: "/products/silleta-piramidal" },
+        ],
+      },
+      {
+        heading: "Silletas para malla electrosoldada",
+        paragraphs: [
+          "En pisos y losas de cimentación con malla se usa la silleta para malla, que tiene base circular. En entrepisos y azoteas conviene la silleta de entrepiso para malla, con menos superficie de contacto. Se coloca en el cruce de los alambres: el inferior entra en los broches profundos y el superior en los broches altos.",
+          "Si tu losa lleva casetón de poliestireno, elige la silleta flexible. Su base evita que la pieza se encaje en el casetón cuando el personal camina sobre la malla. Toma en cuenta que ahí su carga máxima baja de 300 a 150 kg, con poliestireno de densidad 12.",
+        ],
+        links: [
+          { label: "Ver silleta para malla", href: "/products/silleta-para-malla" },
+          { label: "Ver silleta flexible para malla", href: "/products/silleta-flexible-para-malla" },
+        ],
+      },
+      {
+        heading: "¿Cuántas silletas necesito por metro cuadrado?",
+        paragraphs: [
+          "Depende de la separación que indique la ficha del modelo. Las silletas de entrepiso se distribuyen cada 60 cm y la piramidal a un máximo de 75 cm, siempre traslapadas, es decir, sin alinear una fila con la siguiente.",
+          "• Cada 60 cm: 1 ÷ (0.60 × 0.60) ≈ 2.8 piezas por m². Una losa de 100 m² lleva unas 278 piezas.",
+          "• Cada 75 cm: 1 ÷ (0.75 × 0.75) ≈ 1.8 piezas por m². Una losa de 100 m² lleva unas 178 piezas.",
+          "Es una cuenta base para cotizar. Agrega piezas para bordes, trabes y zonas donde el personal camina con carretilla, y respeta la separación del proyecto estructural si es menor.",
+        ],
+      },
+      {
+        heading: "Cuál elegir según tu obra en Querétaro y El Bajío",
+        paragraphs: [
+          "• Casa habitación en Juriquilla, Zibatá o Corregidora: silleta F o de entrepiso para la losa, y piramidal o para malla en la cimentación.",
+          "• Nave o piso industrial en El Marqués: silleta para malla en pisos con electrosoldada, o silleta H si el armado es de varilla gruesa.",
+          "• Losa aligerada con casetón: silleta flexible para malla en la capa de compresión.",
+          "• Prefabricados y concreto aparente: silleta H o H de 4 puntos, por su contacto mínimo con el molde.",
+          "La medida la define siempre el recubrimiento del plano. Si tienes duda, consúltalo con el responsable estructural antes de pedir.",
+        ],
+      },
+      {
+        heading: "Errores comunes al colocar silletas",
+        paragraphs: [
+          "• Alinear todas las filas en lugar de traslaparlas.",
+          "• Usar una silleta de malla para sostener varilla gruesa.",
+          "• Ampliar la separación para ahorrar piezas: la malla se cuelga entre apoyos.",
+          "• Apoyar sobre terreno suelto sin plantilla, lo que hunde la pieza y reduce el recubrimiento.",
+          "• No revisar las silletas después de que la cuadrilla camina sobre el armado y antes de colar.",
+        ],
+      },
+      {
+        heading: "Preguntas frecuentes",
+        paragraphs: [
+          "¿La silleta se queda dentro del concreto? Sí. Es de plástico inerte: no reacciona con el concreto ni se oxida.",
+          "¿Qué silleta uso para un recubrimiento de 2.5 cm? Con varilla, la silleta F o la H de 2.5 cm. Con malla, la silleta para malla o la flexible, según la losa.",
+          "¿Las venden por pieza o por empaque? El contenido del empaque cambia con el modelo y la medida. Dinos cuántos metros cuadrados vas a colar y te cotizamos la cantidad.",
+        ],
+      },
+      {
+        heading: "Cotiza tus silletas en Querétaro",
+        paragraphs: [
+          "Estamos en Prol. Bernardo Quintana 2481, Bod. 15, Querétaro. Llámanos al 442 251 7169 o al 442 251 7168, o escríbenos por WhatsApp al 442 155 0415 con el tipo de acero, el recubrimiento y los metros cuadrados de tu losa.",
+        ],
+        links: [
+          { label: "Cotizar silletas por WhatsApp", href: "https://wa.me/524421550415?text=Hola,%20quiero%20cotizar%20silletas%20para%20mi%20obra%20en%20Quer%C3%A9taro." },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "vibrador-gasolina-cipsa-queretaro",
+    title: "Vibrador a gasolina CIPSA en Querétaro: cuándo conviene y cómo usarlo en tu colado",
+    excerpt: "Vibrador para concreto CIPSA a gasolina en Querétaro: datos de ficha, en qué obras conviene frente a uno eléctrico y cómo vibrar sin dejar huecos.",
+    image: "/Image/dfac-cimbra-septiembre/vibrador-cipsa-gasolina-1.png",
+    category: "Equipos",
+    location: "Querétaro y El Bajío",
+    author: "Equipo DFAC Querétaro",
+    date: "2026-12-20",
+    readTime: "3 min",
+    content: [
+      {
+        heading: "Un vibrador para obras sin corriente eléctrica",
+        paragraphs: [
+          "En un fraccionamiento nuevo de Zibatá o en un predio industrial de El Marqués es común colar la cimentación antes de tener luz en la obra. Ahí conviene un vibrador a gasolina: trabaja sin toma eléctrica y sin tender extensiones sobre el armado.",
+          "El vibrador CIPSA transmite la vibración al concreto fresco para sacar el aire atrapado. Un concreto bien vibrado queda más denso, envuelve mejor la varilla y sale con menos huecos al descimbrar.",
+        ],
+      },
+      {
+        heading: "Datos de ficha técnica",
+        paragraphs: ["Información de la ficha del equipo que manejamos en Querétaro:"],
+        table: {
+          headers: ["Característica", "Vibrador CIPSA a gasolina"],
+          rows: [
+            ["Modelo", "MVMP5"],
+            ["Potencia", "5.5 HP"],
+            ["Arranque", "Retráctil"],
+            ["Conjunto vibratorio", "6 m de longitud"],
+            ["Cabezal estándar", "38 mm"],
+            ["Chicotes que se le adaptan", "6 y 7 m"],
+          ],
+        },
+        links: [
+          { label: "Ver vibrador CIPSA a gasolina", href: "/products/vibrador-para-concreto-a-gasolina-cipsa-dfac" },
+        ],
+      },
+      {
+        heading: "¿Gasolina o eléctrico?",
+        paragraphs: [
+          "• Elige gasolina si la obra no tiene corriente, si te mueves entre varios frentes o si cuelas cimentaciones y firmes a cielo abierto.",
+          "• Elige eléctrico si trabajas en interiores o espacios cerrados. El motor a gasolina produce monóxido de carbono y no debe usarse sin ventilación.",
+        ],
+        links: [
+          { label: "Ver vibrador eléctrico Makita", href: "/products/vibrador-para-concreto-electrico-makita" },
+        ],
+      },
+      {
+        heading: "Cómo vibrar bien el concreto",
+        paragraphs: [
+          "• Mete el cabezal en vertical y deja que baje por su propio peso.",
+          "• Cuela por capas y entra un poco en la capa anterior para que ambas se unan.",
+          "• Retíralo despacio cuando dejen de salir burbujas y la superficie se vea brillante.",
+          "• No lo uses para arrastrar el concreto de un lado a otro: separa la grava de la pasta.",
+          "• Evita recargarlo en la varilla o en la cimbra.",
+          "En los meses de calor del Bajío el concreto pierde trabajabilidad más rápido. Ten el equipo encendido y probado antes de que llegue la olla.",
+        ],
+      },
+      {
+        heading: "Cotiza en Querétaro",
+        paragraphs: [
+          "Pregunta por disponibilidad, precio y chicotes compatibles al 442 251 7169 o al 442 251 7168. Nuestra bodega está en Prol. Bernardo Quintana 2481, Bod. 15.",
+        ],
+        links: [
+          { label: "Cotizar vibrador CIPSA por WhatsApp", href: "https://wa.me/524421550415?text=Hola,%20quiero%20cotizar%20un%20vibrador%20CIPSA%20a%20gasolina%20en%20Quer%C3%A9taro." },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "vibrador-externo-ar26-prefabricados-queretaro",
+    title: "Vibrador externo Wacker Neuson AR26 en Querétaro: usos en moldes y prefabricados",
+    excerpt: "Vibrador externo Wacker Neuson AR26 en Querétaro: qué es, datos de ficha técnica y cuándo conviene en moldes, prefabricados y manejo de material a granel.",
+    image: "/Image/vibrador-wacker-neuson-1.png",
+    category: "Equipos",
+    location: "Querétaro y El Bajío",
+    author: "Equipo DFAC Querétaro",
+    date: "2026-12-13",
+    readTime: "3 min",
+    content: [
+      {
+        heading: "¿Qué es un vibrador externo?",
+        paragraphs: [
+          "A diferencia del vibrador de chicote, que se sumerge en el concreto, el vibrador externo se fija por fuera del molde o de la cimbra. La vibración pasa por la pared y llega a la mezcla.",
+          "Es útil cuando el cabezal no cabe: muros delgados, piezas con mucho acero o moldes cerrados. Por eso interesa a los talleres de prefabricados y a las plantas de los corredores industriales de Querétaro.",
+        ],
+      },
+      {
+        heading: "Ficha técnica del AR26",
+        paragraphs: ["Datos del modelo AR26 de Wacker Neuson:"],
+        table: {
+          headers: ["Característica", "AR26"],
+          rows: [
+            ["Tensión", "230 V, trifásico"],
+            ["Frecuencia", "60 Hz"],
+            ["Potencia nominal", "0.4 kW"],
+            ["Corriente nominal", "1.3 A"],
+            ["Fuerza centrífuga", "3 kN (máxima 3.44 kN)"],
+            ["Medidas", "274 × 190 × 102 mm"],
+            ["Peso", "5.42 kg"],
+          ],
+        },
+        links: [
+          { label: "Ver vibrador externo Wacker Neuson", href: "/products/vibrador-para-concreto-externo-wacker-neuson-dfac" },
+        ],
+      },
+      {
+        heading: "Fuerza ajustable y sin mantenimiento periódico",
+        paragraphs: [
+          "Los discos de masa excéntrica se quitan o se desplazan con una llave para subir o bajar la fuerza centrífuga. Así se adapta el mismo equipo a un molde ligero o a uno más robusto.",
+          "Sus cojinetes vienen lubricados de por vida, por lo que el fabricante no pide mantenimiento periódico.",
+        ],
+      },
+      {
+        heading: "¿En qué trabajos conviene?",
+        paragraphs: [
+          "• Compactación de concreto en moldes y cimbras rígidas.",
+          "• Fabricación de piezas prefabricadas.",
+          "• Llenado, transporte y tamizado de material a granel, para que no se apelmace.",
+          "Para losas, zapatas y columnas coladas en sitio suele ser más práctico un vibrador de chicote.",
+        ],
+        links: [
+          { label: "Ver vibrador a gasolina CIPSA", href: "/products/vibrador-para-concreto-a-gasolina-cipsa-dfac" },
+        ],
+      },
+      {
+        heading: "Antes de instalarlo",
+        paragraphs: [
+          "• Confirma que tu instalación sea trifásica de 230 V y pide a un electricista que haga la conexión a tierra.",
+          "• Fíjalo a una parte rígida del molde. Si la pared es muy flexible, la vibración se pierde antes de llegar al concreto.",
+          "• Revisa los tornillos de fijación y los cierres del molde durante la jornada, porque la vibración los afloja.",
+        ],
+      },
+      {
+        heading: "Cotiza en Querétaro",
+        paragraphs: [
+          "Cuéntanos qué molde o equipo vas a vibrar y te decimos si el AR26 es adecuado. Llama al 442 251 7169 o al 442 251 7168.",
+        ],
+        links: [
+          { label: "Cotizar vibrador AR26 por WhatsApp", href: "https://wa.me/524421550415?text=Hola,%20quiero%20cotizar%20el%20vibrador%20externo%20AR26%20en%20Quer%C3%A9taro." },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "chicote-vibrador-enar-6-metros-queretaro",
+    title: "Chicote para vibrador ENAR de 6 metros en Querétaro: compatibilidad, uso y cuidados",
+    excerpt: "Chicote ENAR de 6 metros para vibrador de concreto en Querétaro: tipo de acoplamiento, cómo saber si le queda a tu motor y cuidados para que dure más.",
+    image: "/Image/dfac-cimbra-septiembre/chicote-vibrador-mpower-2.png",
+    category: "Accesorios",
+    location: "Querétaro y El Bajío",
+    author: "Equipo DFAC Querétaro",
+    date: "2026-12-06",
+    readTime: "3 min",
+    content: [
+      {
+        heading: "¿Qué hace el chicote en un vibrador de concreto?",
+        paragraphs: [
+          "El chicote es la manguera flexible que une el motor con el cabezal. Lleva el movimiento hasta la punta, que es la que vibra dentro del concreto y saca el aire atrapado.",
+          "Es también la pieza que más se maltrata: se arrastra, se dobla y roza con la varilla. Muchas veces el motor sigue bien y basta con cambiar el chicote para volver a colar.",
+        ],
+      },
+      {
+        heading: "Características del chicote ENAR de 6 metros",
+        paragraphs: ["Datos de la ficha técnica:"],
+        table: {
+          headers: ["Característica", "Detalle"],
+          rows: [
+            ["Longitud", "6 m"],
+            ["Cabezal", "38 mm"],
+            ["Tipo", "Pendular"],
+            ["Acoplamiento", "Tipo muela (Dynapac)"],
+            ["Refuerzo", "Malla y fleje interior de acero, extremos recauchutados"],
+            ["Línea", "Serie Eagle, económica"],
+          ],
+        },
+        links: [
+          { label: "Ver chicote ENAR de 6 metros", href: "/products/chicote-para-vibrador-a-gasolina-enar" },
+        ],
+      },
+      {
+        heading: "¿Le queda a mi motor?",
+        paragraphs: [
+          "Lo primero es el acoplamiento. Este chicote usa conexión tipo muela, conocida como Dynapac. Compara la salida de tu motor con la foto del producto o mándanos una imagen por WhatsApp antes de comprar.",
+          "Si necesitas otra longitud con el mismo tipo de acoplamiento, el chicote Mpower se maneja en 4 y 7 metros, también con cabezal de 38 mm.",
+        ],
+        links: [
+          { label: "Ver chicote Mpower de 4 y 7 metros", href: "/products/chicote-para-vibrador-a-gasolina-mpower" },
+        ],
+      },
+      {
+        heading: "¿Cuándo convienen 6 metros?",
+        paragraphs: [
+          "Con 6 metros puedes dejar el motor fuera del armado y alcanzar zapatas, trabes, muros y columnas sin moverlo a cada momento. En una losa de vivienda en Corregidora o El Refugio, por ejemplo, se avanza por franjas y se reubica el motor pocas veces.",
+        ],
+      },
+      {
+        heading: "Cuidados para que dure más",
+        paragraphs: [
+          "• No lo dobles en ángulos cerrados mientras trabaja.",
+          "• No jales el motor desde la manguera.",
+          "• No dejes el cabezal vibrando fuera del concreto: ahí se calienta.",
+          "• Lávalo al terminar, antes de que el concreto endurezca.",
+          "• Guárdalo enrollado en círculos amplios y bajo techo.",
+        ],
+      },
+      {
+        heading: "Cotiza en Querétaro",
+        paragraphs: [
+          "Consulta disponibilidad, precio y condiciones de garantía al 442 251 7169 o al 442 251 7168. También puedes visitarnos en Prol. Bernardo Quintana 2481, Bod. 15.",
+        ],
+        links: [
+          { label: "Cotizar chicote por WhatsApp", href: "https://wa.me/524421550415?text=Hola,%20quiero%20cotizar%20un%20chicote%20ENAR%20de%206%20metros%20en%20Quer%C3%A9taro." },
+        ],
+      },
+    ],
+  },
   {
     slug: "tubo-para-cimbra-sonotubo-columnas-concreto",
     title: "Tubo para cimbra (Sonotubo): una solución práctica para columnas de concreto",

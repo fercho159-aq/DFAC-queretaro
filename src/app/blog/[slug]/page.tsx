@@ -94,6 +94,39 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
                     </p>
                   ))}
                 </div>
+                {section.table && (
+                  <div className="mt-6 overflow-x-auto rounded-lg border">
+                    <table className="w-full text-left text-sm md:text-base">
+                      <thead className="bg-card">
+                        <tr>
+                          {section.table.headers.map((header) => (
+                            <th key={header} className="p-3 font-bold">{header}</th>
+                          ))}
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {section.table.rows.map((row, rIndex) => (
+                          <tr key={rIndex} className="border-t">
+                            {row.map((cell, cIndex) => (
+                              <td key={cIndex} className="p-3 text-foreground/80">{cell}</td>
+                            ))}
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                )}
+                {section.links && (
+                  <ul className="mt-6 space-y-2">
+                    {section.links.map((link) => (
+                      <li key={link.href}>
+                        <Link href={link.href} className="font-semibold text-primary underline underline-offset-4">
+                          {link.label}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                )}
                 {section.image && (
                   <div className="mt-6 relative w-full aspect-[16/9] rounded-lg overflow-hidden shadow-md">
                     <Image

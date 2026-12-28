@@ -1,6 +1,7 @@
 import type { MetadataRoute } from 'next'
 import { promises as fs } from 'fs'
 import path from 'path'
+import { blogPosts } from '@/lib/blog-data'
 
 const BASE_URL = 'https://dfacparacimbra.com.mx'
 
@@ -27,5 +28,20 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.7,
   }))
 
-  return [...staticPages, ...productPages]
+  // Solo las notas escritas para Querétaro; las demás son copia del blog de CDMX.
+  const blogPages: MetadataRoute.Sitemap = blogPosts
+    .filter((p) => p.location.includes('Querétaro'))
+    .map((p) => ({
+      url: `${BASE_URL}/blog/${p.slug}`,
+      lastModified: new Date(p.date),
+      changeFrequency: 'monthly',
+      priority: 0.6,
+    }))
+
+  return [
+    ...staticPages,
+    { url: `${BASE_URL}/blog`, changeFrequency: 'weekly', priority: 0.7 },
+    ...productPages,
+    ...blogPages,
+  ]
 }
